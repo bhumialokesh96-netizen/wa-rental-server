@@ -1,0 +1,14 @@
+{
+  "name": "wa-rental-server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.15.1",
+    "firebase-admin": "^12.0.0",
+    "uuid": "^9.0.1"
+  }
+}
